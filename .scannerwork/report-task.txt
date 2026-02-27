@@ -1,0 +1,6 @@
+projectKey=auditoria
+serverUrl=http://localhost:9000
+serverVersion=10.4.1.88267
+dashboardUrl=http://localhost:9000/dashboard?id=auditoria
+ceTaskId=5e6bf3be-6058-4e78-aa46-e7b03374b2bd
+ceTaskUrl=http://localhost:9000/api/ce/task?id=5e6bf3be-6058-4e78-aa46-e7b03374b2bd
